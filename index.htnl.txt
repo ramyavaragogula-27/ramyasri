@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Developer Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background-color: #333;
+      color: #fff;
+      padding: 20px 0;
+    }
+    section {
+      padding: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    footer {
+      background-color: #333;
+      color: #fff;
+      padding: 10px 0;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hi, I'm a Web Developer</h1>
+    <p>Building beautiful and responsive websites</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>Hello! I'm passionate about web development and creating interactive, user-friendly websites.</p>
+    <a href="#projects" class="btn">View My Projects</a>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <ul style="list-style: none; padding: 0;">
+      <li>✔ Portfolio Website</li>
+      <li>✔ Responsive Landing Page</li>
+      <li>✔ Login Form with Validation</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 My Portfolio | Built with ❤️ using HTML & CSS</p>
+  </footer>
+</body>
+</html>
